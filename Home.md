@@ -51,8 +51,9 @@ PowerBI is used as the visualization tool.Power BI is a cloud-based tool that in
 
 
 # Test Cases
-TestCase1 : Validate no duplicates in resultant file.
-TestCase2 : Validate input file is still available and not altered after process is completed or terminated.
-TestCase3 : Validate PowerBI report matches query result.
-TestCase4 : Select a sample from input file and verify its presence in the output file.
+
+> TestCase1 : Validate no duplicates in resultant file.
+> TestCase2 : Validate input file is still available and not altered after process is completed or terminated.
+> TestCase3 : Validate PowerBI report matches query result.
+> TestCase4 : Select a sample from input file and verify its presence in the output file.
 
