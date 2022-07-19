@@ -9,7 +9,8 @@ Azure is a fast and highly scalable data exploration service for log and element
 
 The pipeline digests two separate datasets(csv files): one that records e-bike journeys in Europe, and another that has details of cities.The pipeline integrates these two datasets into a single SQL database.
 
-<img width="715" alt="Drawing1" src="https://user-images.githubusercontent.com/64665738/179691728-b5670d18-26fa-4b13-aa01-9db02efb73f8.png">
+
+<img width="1431" alt="Drawing Architecture" src="https://user-images.githubusercontent.com/64665738/179803834-d508e5c8-6a92-4dd4-8c75-27f377ff302c.png">
 
 # Key pipeline stages:
 
@@ -39,7 +40,8 @@ When new rides.csv file is generated every hour, we add triggers in the pipeline
 
 I tried to design the SQL database like a star schema, with the rides, number_of_days, average_rides as fact tables and cities, city_details as dimension tables.
 
-<img width="464" alt="Drawing" src="https://user-images.githubusercontent.com/64665738/179699893-76b834ec-4fe5-474e-832a-8dfe9b691519.png">
+
+<img width="1346" alt="Drawing SQL" src="https://user-images.githubusercontent.com/64665738/179803969-6b760b94-c8cf-452e-b606-0f199a74edb3.png">
 
 2. ## Visualization
 
@@ -49,5 +51,8 @@ PowerBI is used as the visualization tool.Power BI is a cloud-based tool that in
 
 
 # Test Cases
-Since Spark has a few limitations to represent test cases. So I prefer to mention a few in the documentation.
+TestCase1 : Validate no duplicates in resultant file.
+TestCase2 : Validate input file is still available and not altered after process is completed or terminated.
+TestCase3 : Validate PowerBI report matches query result.
+TestCase4 : Select a sample from input file and verify its presence in the output file.
 
