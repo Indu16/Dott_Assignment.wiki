@@ -30,8 +30,6 @@ can be retrieved and transformed. As part of Data Preprocessing, elimination of 
 
 Pipeline is created to deploy notebooks in DataBricks.
 
-> **Azure DevOps**
-
 Repositories are created to facilitate SQL database server.Service Principle is used to access values and is secured with a password stored in Key Vault.We use SQL database server to process the queries and generate output. 
 
 When new rides.csv file is generated every hour, we add triggers in the pipeline created in ADF. Using the triggers we can schedule to receive the files.
