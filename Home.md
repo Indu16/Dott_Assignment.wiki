@@ -12,8 +12,8 @@ The pipeline digests two separate datasets(csv files): one that records e-bike j
 
 <img width="1431" alt="Drawing Architecture" src="https://user-images.githubusercontent.com/64665738/179803834-d508e5c8-6a92-4dd4-8c75-27f377ff302c.png">
 
+<img width="1431" alt="Drawing Architecture (1)" src="https://user-images.githubusercontent.com/64665738/182387826-85bdd43e-6588-4ea5-9c73-5d5c0a26a716.png">
 # Key pipeline stages:
-
 1. ## Azure Data Factory (ADF)
 
 ADF is a cloud-based data integration service that allows to integrate different data stores and perform activities on the data. ADF allows to create data-driven workflows for orchestrating and automating data movement and data transformation. 
