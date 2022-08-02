@@ -9,9 +9,6 @@ Azure is a fast and highly scalable data exploration service for log and element
 
 The pipeline digests two separate datasets(csv files): one that records e-bike journeys in Europe, and another that has details of cities.The pipeline integrates these two datasets into a single SQL database.
 
-
-<img width="1431" alt="Drawing Architecture" src="https://user-images.githubusercontent.com/64665738/179803834-d508e5c8-6a92-4dd4-8c75-27f377ff302c.png">
-
 <img width="1431" alt="Drawing Architecture (1)" src="https://user-images.githubusercontent.com/64665738/182387826-85bdd43e-6588-4ea5-9c73-5d5c0a26a716.png">
 # Key pipeline stages:
 1. ## Azure Data Factory (ADF)
